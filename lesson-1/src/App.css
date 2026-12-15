@@ -1,4 +1,5 @@
-.counter {
+.counter 
+{
   font-size: 16px;
   padding: 5px 10px;
   border-radius: 5px;
@@ -11,40 +12,57 @@
   &:hover {
     border-color: var(--accent-border);
   }
-  &:focus-visible {
+  &:focus-visible 
+  {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
   }
 }
-.shelf {
+.shelf-section
+{
+  margin-bottom: 40px;
+}
+.shelf-section-h3
+{
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.shelf 
+{
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
   justify-content: center;
   margin-bottom: 32px;
 }
-.hero {
+.hero 
+{
   position: relative;
 
   .base,
   .framework,
-  .vite {
+  .vite 
+  {
     inset-inline: 0;
     margin: 0 auto;
   }
 
-  .base {
+  .base 
+  {
     width: 170px;
     position: relative;
     z-index: 0;
   }
 
   .framework,
-  .vite {
+  .vite 
+  {
     position: absolute;
   }
 
-  .framework {
+  .framework 
+  {
     z-index: 1;
     top: 34px;
     height: 28px;
@@ -52,7 +70,8 @@
       scale(1.4);
   }
 
-  .vite {
+  .vite 
+  {
     z-index: 0;
     top: 107px;
     height: 26px;
@@ -70,7 +89,8 @@
   place-items: center;
   flex-grow: 1;
 
-  @media (max-width: 1024px) {
+  @media (max-width: 1024px) 
+  {
     padding: 32px 20px 24px;
     gap: 18px;
   }
@@ -81,7 +101,8 @@
   border-top: 1px solid var(--border);
   text-align: left;
 
-  & > div {
+  & > div 
+  {
     flex: 1 1 0;
     padding: 32px;
     @media (max-width: 1024px) {
@@ -89,13 +110,15 @@
     }
   }
 
-  .icon {
+  .icon 
+  {
     margin-bottom: 16px;
     width: 22px;
     height: 22px;
   }
 
-  @media (max-width: 1024px) {
+  @media (max-width: 1024px) 
+  {
     flex-direction: column;
     text-align: center;
   }
@@ -104,7 +127,8 @@
 #docs {
   border-right: 1px solid var(--border);
 
-  @media (max-width: 1024px) {
+  @media (max-width: 1024px) 
+  {
     border-right: none;
     border-bottom: 1px solid var(--border);
   }
@@ -117,7 +141,8 @@
   gap: 8px;
   margin: 32px 0 0;
 
-  .logo {
+  .logo 
+  {
     height: 18px;
   }
 
@@ -142,7 +167,8 @@
     }
   }
 
-  @media (max-width: 1024px) {
+  @media (max-width: 1024px) 
+  {
     margin-top: 20px;
     flex-wrap: wrap;
     justify-content: center;
@@ -162,7 +188,8 @@
 #spacer {
   height: 88px;
   border-top: 1px solid var(--border);
-  @media (max-width: 1024px) {
+  @media (max-width: 1024px) 
+  {
     height: 48px;
   }
 }
@@ -179,11 +206,13 @@
     border: 5px solid transparent;
   }
 
-  &::before {
+  &::before 
+  {
     left: 0;
     border-left-color: var(--border);
   }
-  &::after {
+  &::after 
+  {
     right: 0;
     border-right-color: var(--border);
   }

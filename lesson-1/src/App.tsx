@@ -22,11 +22,11 @@ function App()
   const unavailableProducts = products.filter((product) => product.stock === 0);
   return (
   <>    
-    <h2>В наличии</h2>
-    <Shelf>
+    <Shelf title="В наличии" isEmpty={availableProducts.length === 0}>
     {availableProducts.map((product) => 
     (
         <ProductCard
+          key={product.id}
           id={product.id}
           name={product.name}
           price={product.price}
@@ -36,11 +36,11 @@ function App()
         />
     ))}
     </Shelf>
-    <h2>Нет в наличии</h2>
-    <Shelf>
+    <Shelf title="Нет в наличии" isEmpty={unavailableProducts.length === 0}>
       {unavailableProducts.map((product) => 
       (
         <ProductCard
+          key={product.id}
           id={product.id}
           name={product.name}
           price={product.price}
