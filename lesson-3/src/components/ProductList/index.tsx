@@ -11,11 +11,16 @@ function ProductList(
      toggleProduct: (id: string) => void
      deleteProduct: (id: string) => void;})
 {
+    if (products.length === 0)
+    {
+        return <p>Список пока пуст. Добавьте первый товар!</p>;
+    }
+    
     return (
     <ul>
         {products.map((task:Product) =>
         (
-            <ProductItem product={task} toggleProduct={toggleProduct} deleteProduct={deleteProduct}></ProductItem>
+            <ProductItem key={task.id} product={task} toggleProduct={toggleProduct} deleteProduct={deleteProduct}></ProductItem>
         ))}
     </ul>
     )
