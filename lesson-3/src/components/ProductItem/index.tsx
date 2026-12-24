@@ -14,7 +14,7 @@ function ProductItem({product, toggleProduct, deleteProduct}:
             <span>{product.title}</span>
             </label>
 
-            <button className="product__delete" type="button" onClick={()=> deleteProduct(product.id)}>
+            <button className="product__delete" type="button" aria-label={`Удалить товар: ${product.title}`} onClick={()=> deleteProduct(product.id)}>
                 Удалить
             </button>
         </li>
