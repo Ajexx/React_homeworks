@@ -24,7 +24,8 @@ function ProductForm({addProduct}: {addProduct: (title:string) => void})
             className="add__product__input"
             value={title} 
             onChange={(event)=> setTitle(event.target.value)}
-            placeholder="Введите название товара: " />
+            placeholder="Введите название товара: " 
+            aria-label={`Название товара`}/>
 
             <button className="add__button" type="submit">Добавить</button>
         </form>
