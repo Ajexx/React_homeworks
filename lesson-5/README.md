@@ -26,15 +26,15 @@
 3. Успешная отправка: заметка появляется в журнале, поля очищаются. <img width="1400" height="876" alt="image" src="https://github.com/user-attachments/assets/6ffa0fb7-47fe-4f35-91fa-92fc0e6f9ba8" />
 4. Заметка с галочкой получает метку «Важно». <img width="1242" height="834" alt="image" src="https://github.com/user-attachments/assets/08f43553-3574-41c7-9de9-b2c6f83aa201" />
 5. Редактирование: новый текст сохраняется в той же записи.
-<img width="342" height="527" alt="image" src="https://github.com/user-attachments/assets/f403dabc-b5fc-4456-bc86-02a769c23ebc" />
+<img width="1161" height="891" alt="image" src="https://github.com/user-attachments/assets/86055824-7f83-4887-9f85-305ebe5979b9" />
 6. Сохранение пустого текста при редактировании: появляется ошибка, старый текст не меняется.
-<img width="360" height="557" alt="image" src="https://github.com/user-attachments/assets/e4a19247-4654-4f00-a506-b3cc96ea6634" />
+<img width="1228" height="900" alt="image" src="https://github.com/user-attachments/assets/5151e19f-1261-4d31-a307-72e489c5e996" />
 7. Отмена редактирования: заметка остаётся прежней.
-<img width="362" height="529" alt="image" src="https://github.com/user-attachments/assets/1803a71a-17be-4177-897b-c72e3b3c2b6e" />
+<img width="1228" height="888" alt="image" src="https://github.com/user-attachments/assets/8b82d44f-1961-4273-8c3e-8f713ac61944" />
 8. Все три варианта фильтра показывают нужные записи.
-<img width="367" height="545" alt="image" src="https://github.com/user-attachments/assets/bc7c418e-b582-4e0a-9df0-87adc3995b24" />
+<img width="1220" height="890" alt="image" src="https://github.com/user-attachments/assets/0a86e0b8-cb53-4c9c-ade3-9051876bf75d" />
 9. Удаление убирает только выбранную запись.
-<img width="352" height="512" alt="image" src="https://github.com/user-attachments/assets/fdf8211d-d87d-45b2-8114-36263be62c84" />
+<img width="1238" height="892" alt="image" src="https://github.com/user-attachments/assets/8107e149-01a5-4841-9ec2-0d6ec0a3f425" />
 10. Кнопки действий меняют показатели, а заметки их не меняют.
 <img width="1196" height="884" alt="image" src="https://github.com/user-attachments/assets/59af1435-3ce5-4e7a-9a6e-fd0784a6ce46" />
 11. «Новая игра» сбрасывает показатели и журнал, имя сохраняется.
